@@ -127,7 +127,7 @@ Connection connection = DriverManager.getConnection(url, username, password);
 ---
 
 ## 👨‍💻 Author
-**Vishal Thakare**
+**Atharv Toggi**
 
 ---
 
